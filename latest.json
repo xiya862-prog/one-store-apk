@@ -1,8 +1,8 @@
 {
   "packageName": "com.oneuirepo.app",
-  "versionName": "1.16.96",
-  "versionCode": 218016914,
+  "versionName": "1.17.14",
+  "versionCode": 218247727,
   "apkUrl": "https://raw.githubusercontent.com/xiya862-prog/one-store-apk/main/one-store.apk",
-  "releaseNotes": "优化 ONE STORE 官方自身更新机制，建立独立安装通道。官方更新不再进入 Universal Installer 安装面板或普通第三方 APK 安装队列。增加更新包包名、版本号、文件完整性及签名身份验证，验证通过后直接调用 Android 系统安装程序。优化更新包暂存与安装完成后的清理机制。第三方 APK 安装流程及原有安全门禁保持不变。",
+  "releaseNotes": "优化 ONE STORE 修复个别问题，后面推送大版本优化部分UI细节",
   "forceUpdate": false
 }
