@@ -1,8 +1,8 @@
 {
   "packageName": "com.oneuirepo.app",
-  "versionName": "1.18.09",
-  "versionCode": 218721301,
+  "versionName": "1.18.10",
+  "versionCode": 218728212,
   "apkUrl": "https://raw.githubusercontent.com/xiya862-prog/one-store-apk/main/one-store.apk",
-  "releaseNotes": "• 优化 GitHub页 分类层级浏览与逐级返回体验。\n• 优化 GitHub 页面滚动表现及项目卡片显示。\n• 优化项目详情页打开与返回体验，减少重复加载。\n• 优化项目卡片点击动画，仅响应当前点击的卡片。\n• 顶部预览卡片左上角图标新增手动点击刷新功能。",
+  "releaseNotes": "• 优化 GitHub 页分类层级浏览与逐级返回体验。\n• 优化 GitHub 页面滚动表现及项目卡片显示。\n• 优化项目详情页打开与返回体验，减少重复加载。\n• 优化项目详情页项目介绍显示，适配夜间模式，改善多语言内容的应用内阅读体验。\n• 优化项目卡片点击动画，仅响应当前点击的卡片。\n• 顶部预览卡片左上角图标新增手动点击刷新功能。",
   "forceUpdate": false
 }
