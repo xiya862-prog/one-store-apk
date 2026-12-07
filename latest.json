@@ -1,8 +1,8 @@
 {
   "packageName": "com.oneuirepo.app",
-  "versionName": "1.18.10",
-  "versionCode": 218728212,
+  "versionName": "1.18.13",
+  "versionCode": 218780081,
   "apkUrl": "https://raw.githubusercontent.com/xiya862-prog/one-store-apk/main/one-store.apk",
-  "releaseNotes": "• 优化 GitHub 页分类层级浏览与逐级返回体验。\n• 优化 GitHub 页面滚动表现及项目卡片显示。\n• 优化项目详情页打开与返回体验，减少重复加载。\n• 优化项目详情页项目介绍显示，适配夜间模式，改善多语言内容的应用内阅读体验。\n• 优化项目卡片点击动画，仅响应当前点击的卡片。\n• 顶部预览卡片左上角图标新增手动点击刷新功能。",
+  "releaseNotes": "【ONE STORE V1.18.13 更新重点】\n\nGitHub 数据加载机制调整\n\n针对 GitHub 页面重复请求较多、后端访问量及数据库读取量增加的问题，本次对数据加载机制进行了优化升级。\n\n从原先偏向网络请求的加载方式，升级为本地持久化缓存优先机制：\n\n• Smart Core 关闭时，采用 60 分钟基础缓存。\n• Smart Core 开启时，采用 6 小时缓存。\n• 缓存有效期内优先读取本地数据，减少重复网络请求。\n• APP 退出或重新启动后，仍可继续使用有效缓存。\n• 缓存过期后，优先展示已有数据，再进行后台更新。\n• 保留手动刷新功能，支持主动获取最新数据。\n\n升级目的：\n\n降低服务器访问量和 D1 数据库读取量，减少不必要的重复请求，同时提升 GitHub 页面的加载速度与连续使用体验。",
   "forceUpdate": false
 }
