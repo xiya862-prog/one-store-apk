@@ -1,8 +1,8 @@
 {
   "packageName": "com.oneuirepo.app",
-  "versionName": "1.18.16",
-  "versionCode": 218796219,
+  "versionName": "1.18.23",
+  "versionCode": 218885665,
   "apkUrl": "https://raw.githubusercontent.com/xiya862-prog/one-store-apk/main/one-store.apk",
-  "releaseNotes": "• 优化 GitHub 头像手动刷新及多彩轮廓动画。\n• 优化管理员后台新项目收录，成功后自动刷新 GitHub 项目列表与分类缓存。\n• 新收录项目将在下次进入 GitHub 页面时显示，并同步保存最新列表与分类数据。",
+  "releaseNotes": "ONE STORE 1.18.23 更新内容\n\n酷安社区关联功能\n- 新增 GitHub 项目与酷安帖子关联功能，支持一个项目绑定多篇酷安帖子。\n- GitHub 项目卡片新增酷安入口胶囊，方便查看项目相关讨论。\n- 新增酷安讨论列表抽屉，支持查看关联帖子标题并直接跳转。\n- 管理员后台支持新增、编辑和删除项目关联的酷安帖子。\n- 采用酷安官方风格 CA 连续线标志，统一入口与帖子列表图标。\n\nGitHub 页面体验优化\n- 优化 GitHub 页面背景色，使整体视觉更加明亮，与项目卡片保持协调。\n- 改善页面背景与系统状态栏的衔接，减少背景拼接感。\n- 保留系统状态栏信号、电量及其他状态图标的正常显示。\n\n缓存机制优化\n- 将酷安帖子标题及链接纳入 GitHub 项目列表缓存，确保缓存命中时也能正常显示酷安入口。\n- 完善 Smart Core 缓存的数据保存与读取，避免关联信息丢失。\n- 升级本地缓存结构，首次升级后自动重建项目缓存。\n- 基础项目缓存周期保持 60 分钟，Smart Core 缓存周期保持 6 小时。\n- 不增加额外网络请求，不改变项目详情页现有加载策略。\n\n版本：1.18.23",
   "forceUpdate": false
 }
