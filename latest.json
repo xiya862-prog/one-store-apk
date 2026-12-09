@@ -1,8 +1,8 @@
 {
   "packageName": "com.oneuirepo.app",
-  "versionName": "1.18.32",
-  "versionCode": 218965995,
+  "versionName": "1.18.35",
+  "versionCode": 218982576,
   "apkUrl": "https://raw.githubusercontent.com/xiya862-prog/one-store-apk/main/one-store.apk",
-  "releaseNotes": "项目详情页项目介绍新增视频播放能力，支持在应用内播放 GitHub README 中的视频内容，并优化视频附件、相对路径及原生 HTML 视频的加载兼容性。",
+  "releaseNotes": "恢复安装器选择流程，点击安装后直接进入 Android 系统原生安装器选择界面；保留多安装器选择能力，支持用户选择已安装的第三方 APK 安装器；优化安装面板安全检测展示，聚焦 VirusTotal 检测结果。",
   "forceUpdate": false
 }
