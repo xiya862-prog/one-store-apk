@@ -1,8 +1,8 @@
 {
   "packageName": "com.oneuirepo.app",
-  "versionName": "1.18.35",
-  "versionCode": 218982576,
+  "versionName": "1.18.37",
+  "versionCode": 218985503,
   "apkUrl": "https://raw.githubusercontent.com/xiya862-prog/one-store-apk/main/one-store.apk",
-  "releaseNotes": "恢复安装器选择流程，点击安装后直接进入 Android 系统原生安装器选择界面；保留多安装器选择能力，支持用户选择已安装的第三方 APK 安装器；优化安装面板安全检测展示，聚焦 VirusTotal 检测结果。",
+  "releaseNotes": "底部返回图标：将 GitHub 页底部导航栏的返回小图标，替换为首页底部导航栏使用的首页图标，统一视觉样式。\n分类详情滚动联动：进入分类详情页后，滑动项目卡片时，让底部导航栏的分类图标随页面滚动同步变化，避免图标停留在原位置。\n项目卡片箭头动画：点击项目卡片后，右下角圆圈内的箭头持续循环运动，直到进入项目详情页；不再只播放一次，避免造成点击无效的误解。\n恢复安装器选择流程，点击安装后直接进入 Android 系统原生安装器选择界面；保留多安装器选择能力，支持用户选择已安装的第三方 APK 安装器；优化安装面板安全检测展示，聚焦 VirusTotal 检测结果。",
   "forceUpdate": false
 }
