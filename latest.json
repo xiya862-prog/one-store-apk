@@ -1,8 +1,8 @@
 {
   "packageName": "com.oneuirepo.app",
-  "versionName": "1.18.37",
-  "versionCode": 218985503,
+  "versionName": "1.18.40",
+  "versionCode": 219055307,
   "apkUrl": "https://raw.githubusercontent.com/xiya862-prog/one-store-apk/main/one-store.apk",
-  "releaseNotes": "底部返回图标：将 GitHub 页底部导航栏的返回小图标，替换为首页底部导航栏使用的首页图标，统一视觉样式。\n分类详情滚动联动：进入分类详情页后，滑动项目卡片时，让底部导航栏的分类图标随页面滚动同步变化，避免图标停留在原位置。\n项目卡片箭头动画：点击项目卡片后，右下角圆圈内的箭头持续循环运动，直到进入项目详情页；不再只播放一次，避免造成点击无效的误解。\n恢复安装器选择流程，点击安装后直接进入 Android 系统原生安装器选择界面；保留多安装器选择能力，支持用户选择已安装的第三方 APK 安装器；优化安装面板安全检测展示，聚焦 VirusTotal 检测结果。",
+  "releaseNotes": "ONE STORE 1.18.40 更新内容\\n\\n【新功能】\\n\\n项目社区链接关联：\\n- 新增 Bilibili、抖音和网站链接关联。\\n- 支持管理员为项目添加和管理多个社区平台链接。\\n- 项目详情页支持查看和跳转关联平台。\\n\\n酷安关联功能：\\n- 支持一个项目关联多个酷安动态。\\n- 管理员可管理关联内容，用户可通过帖子抽屉查看和跳转。\\n- 社区关联数据支持缓存。",
   "forceUpdate": false
 }
