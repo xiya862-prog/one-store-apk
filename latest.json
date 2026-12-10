@@ -3,6 +3,6 @@
   "versionName": "1.18.40",
   "versionCode": 219055307,
   "apkUrl": "https://raw.githubusercontent.com/xiya862-prog/one-store-apk/main/one-store.apk",
-  "releaseNotes": "ONE STORE 1.18.40 更新内容\\n\\n【新功能】\\n\\n项目社区链接关联：\\n- 新增 Bilibili、抖音和网站链接关联。\\n- 支持管理员为项目添加和管理多个社区平台链接。\\n- 项目详情页支持查看和跳转关联平台。\\n\\n酷安关联功能：\\n- 支持一个项目关联多个酷安动态。\\n- 管理员可管理关联内容，用户可通过帖子抽屉查看和跳转。\\n- 社区关联数据支持缓存。",
+  "releaseNotes": "ONE STORE 1.18.40 更新内容\n\n【新功能】\n\n项目社区链接关联：\n- 新增 Bilibili、抖音和网站链接关联。\n- 支持管理员为项目添加和管理多个社区平台链接。\n- 项目详情页支持查看和跳转关联平台。\n\n酷安关联功能：\n- 支持一个项目关联多个酷安动态。\n- 管理员可管理关联内容，用户可通过帖子抽屉查看和跳转。\n- 社区关联数据支持缓存。",
   "forceUpdate": false
 }
