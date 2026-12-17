@@ -1,7 +1,7 @@
 {
   "packageName": "com.oneuirepo.app",
-  "versionName": "1.18.86",
-  "versionCode": 219676577,
+  "versionName": "1.18.87",
+  "versionCode": 219680265,
   "apkUrl": "https://raw.githubusercontent.com/xiya862-prog/one-store-apk/main/one-store.apk",
   "releaseNotes": "【GitHub 全网搜索】\n- GitHub 页面新增「GitHub 全网」搜索模式，可直接搜索 GitHub 公开仓库。\n- 支持关键词搜索，浏览 ONE STORE 尚未收录的公开项目。\n- 新增平台筛选、编程语言筛选和排序功能。\n- 支持搜索结果分页加载。\n- 全网搜索结果仅供浏览，不会自动收录到 ONE STORE。\n\n【搜索体验优化】\n- 已收录项目保留关键词实时过滤。\n- 全网搜索采用手动触发，点击搜索按钮后执行。\n- 优化折叠屏外屏搜索按钮显示。\n- 完善搜索请求、分页和缓存处理。",
   "forceUpdate": false
