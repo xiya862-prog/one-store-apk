@@ -1,8 +1,8 @@
 {
   "packageName": "com.oneuirepo.app",
-  "versionName": "1.18.63",
-  "versionCode": 219340851,
+  "versionName": "1.18.86",
+  "versionCode": 219676577,
   "apkUrl": "https://raw.githubusercontent.com/xiya862-prog/one-store-apk/main/one-store.apk",
-  "releaseNotes": "ONE STORE 更新内容\n\n【GitHub 分类页优化】\n- 优化分类页面布局，提升不同屏幕尺寸下的显示效果。\n- 完善折叠屏适配，折叠状态采用双列布局，展开状态采用四列布局。\n\n【平台筛选功能】\n- 新增平台筛选栏，支持全部、Android、HarmonyOS、iOS、Windows、macOS、Linux 七个平台。\n- 支持横向滑动浏览平台选项。\n- 支持平台筛选与原有一级、二级分类联动，快速查找不同平台的开源项目。\n- 支持后台为项目配置多个适用平台，并根据项目的平台属性自动筛选。\n- 更新各平台专属图标，采用对应平台的品牌视觉风格。\n\n【页面布局调整】\n- 移除专题页面顶部预览卡片，简化页面布局。\n- 保留项目页面顶部预览卡片。",
+  "releaseNotes": "【GitHub 全网搜索】\n- GitHub 页面新增「GitHub 全网」搜索模式，可直接搜索 GitHub 公开仓库。\n- 支持关键词搜索，浏览 ONE STORE 尚未收录的公开项目。\n- 新增平台筛选、编程语言筛选和排序功能。\n- 支持搜索结果分页加载。\n- 全网搜索结果仅供浏览，不会自动收录到 ONE STORE。\n\n【搜索体验优化】\n- 已收录项目保留关键词实时过滤。\n- 全网搜索采用手动触发，点击搜索按钮后执行。\n- 优化折叠屏外屏搜索按钮显示。\n- 完善搜索请求、分页和缓存处理。",
   "forceUpdate": false
 }
