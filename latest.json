@@ -1,8 +1,8 @@
 {
   "packageName": "com.oneuirepo.app",
-  "versionName": "1.18.91",
-  "versionCode": 219764616,
+  "versionName": "1.19.10",
+  "versionCode": 220171461,
   "apkUrl": "https://raw.githubusercontent.com/xiya862-prog/one-store-apk/main/one-store.apk",
-  "releaseNotes": "视觉体验调整：移除 GitHub 页面卡片外层灰色描边；优化项目详情页白色背景及状态栏适配。",
+  "releaseNotes": "1. 应用更新优化：修复已更新应用重复显示的问题；完善版本号语义识别，优化开发版及带后缀版本的更新判断；优化应用卡片更新交互，支持下载进度显示及安装状态自动切换。\n2. 安装器管理优化：设置新增 Universal Installer 安装器选择，优化安装器选择与调用流程。\n3. 首页工具优化：统一工具卡片布局与视觉效果；新增手机已安装应用添加功能，支持显示应用图标及长按移除；优化添加来源弹窗、卡片排列及展开收起功能。\n4. 项目详情页优化：优化下载进度条视觉效果与交互体验。",
   "forceUpdate": false
 }
