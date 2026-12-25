@@ -1,8 +1,8 @@
 {
   "packageName": "com.oneuirepo.app",
-  "versionName": "1.19.11",
-  "versionCode": 220201503,
+  "versionName": "1.19.13",
+  "versionCode": 220379263,
   "apkUrl": "https://raw.githubusercontent.com/xiya862-prog/one-store-apk/main/one-store.apk",
-  "releaseNotes": "优化项目详情页五色动态斜条纹效果；调整版本胶囊、统计卡片及功能按钮配色，强化信息区块的视觉层次，让页面更美观、信息更直观。",
+  "releaseNotes": "1. 优化 GitHub 页面社区入口视觉设计：项目卡片统一采用橙色双色项目图标，参考 GitLab 底部导航栏项目图标造型；社区与相关链接窗口分别展示酷安绿色 CA、哔哩哔哩粉色品牌、抖音单色轮廓音符及网页蓝紫色轨道图标。保留原有管理员配置、链接分类、打开方式及交互功能。\n2. 优化项目详情页视频播放器，提升视频播放体验。\n3. 优化项目详情页历史版本展示与浏览体验。",
   "forceUpdate": false
 }
